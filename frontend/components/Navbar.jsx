@@ -15,8 +15,8 @@ export default function Navbar() {
     { href: "/explorer", label: "Data Explorer" },
     { href: "/profiles", label: "Profiles" },
     { href: "/analytics", label: "Analytics" },
+    { href: "/notifications", label: "Notifications" },
     { href: "/tutorial", label: "Tutorial" },
-    { href: "/help", label: "Help" },
   ];
 
   return (
