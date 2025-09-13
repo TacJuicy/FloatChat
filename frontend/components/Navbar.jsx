@@ -23,7 +23,7 @@ export default function Navbar() {
     <nav className="flex justify-between items-center px-6 py-3 shadow-sm bg-white backdrop-blur-md sticky top-0 z-50 border-b border-gray-200">
       {/* Logo */}
       <Link href="/" className="text-2xl font-bold text-blue-600 hover:text-blue-700 transition">
-        🌊 ARGO Explorer
+        🌊 AquaBot
       </Link>
 
       {/* Desktop Links */}

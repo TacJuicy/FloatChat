@@ -23,7 +23,7 @@ export default function HomePage() {
 
       {/* Navigation Bar */}
       <nav className="absolute top-0 left-0 w-full flex justify-between items-center px-8 py-6 z-20">
-        <div className="text-white font-bold text-xl">🌊 Argo Dashboard</div>
+        <div className="text-white font-bold text-xl">🌊 AquaBot</div>
         <div className="flex space-x-8 text-white font-medium">
           <a href="/tutorial" className="hover:text-blue-300 transition">What We Do</a>
           <a href="/login" className="hover:text-blue-300 transition">Login</a>
@@ -34,7 +34,7 @@ export default function HomePage() {
       {/* Hero Section */}
       <main className="relative z-10 flex flex-col items-center justify-center text-center min-h-screen px-6">
         <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white mb-4">
-          Argo Float Dashboard
+          Ocean data Explorer
         </h1>
         <p className="text-lg sm:text-xl md:text-2xl text-gray-200 max-w-2xl mb-8">
           An AI-powered solution to explore, query, and visualize global ocean data
