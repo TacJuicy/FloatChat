@@ -1,8 +1,10 @@
 import DataTable from "@/components/DataTable";
+import Navbar from "@/components/Navbar";
 
 export default function ExplorerPage() {
   return (
     <>
+      <Navbar />
       <main className="min-h-screen bg-white">
 
         {/* Main Content Area */}

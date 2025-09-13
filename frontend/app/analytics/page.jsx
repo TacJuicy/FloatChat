@@ -1,6 +1,6 @@
 // app/analytics/page.tsx
 "use client";
-
+import Navbar from "@/components/Navbar";
 import {
   LineChart,
   Line,
@@ -31,6 +31,8 @@ const heatmapData = [
 
 export default function AnalyticsPage() {
   return (
+    <>
+    <Navbar />
     <div className="p-6">
       <h1 className="text-2xl font-bold mb-6 text-gray-800">
         Analytics Dashboard
@@ -104,5 +106,6 @@ export default function AnalyticsPage() {
         </p>
       </div>
     </div>
+    </>
   );
 }

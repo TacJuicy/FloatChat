@@ -1,6 +1,7 @@
 // app/profiles/page.tsx
 "use client";
 
+import Navbar from "@/components/Navbar";
 import {
   LineChart,
   Line,
@@ -23,6 +24,8 @@ const profileData = [
 
 export default function ProfilesPage() {
   return (
+    <>
+    <Navbar />
     <div className="p-6">
       <h1 className="text-2xl font-bold mb-6">Float Profiles</h1>
 
@@ -68,5 +71,6 @@ export default function ProfilesPage() {
         </ul>
       </div>
     </div>
+    </>
   );
 }

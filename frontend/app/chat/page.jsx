@@ -17,6 +17,7 @@ export default function ChatPage() {
 
   return (
     <div className="flex flex-col h-screen">
+      <Navbar />
 
       <div className="flex-1 flex flex-col items-center justify-center px-4 text-center">
         {!started ? (

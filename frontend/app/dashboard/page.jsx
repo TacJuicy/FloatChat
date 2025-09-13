@@ -117,6 +117,8 @@ const MapView = () => (
 
 export default function DashboardPage() {
   return (
+    <>
+    <Navbar />
     <main className="px-4 sm:px-6 py-6 bg-gray-50 min-h-screen relative z-0">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
@@ -237,5 +239,6 @@ export default function DashboardPage() {
         </div>
       </div>
     </main>
+    </>
   );
 }

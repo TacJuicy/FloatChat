@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useRef } from "react";
+import Navbar from "@/components/Navbar";
 import { motion } from "framer-motion";
 import { MapContainer, TileLayer, Marker, Popup } from "react-leaflet";
 import {
@@ -83,6 +84,8 @@ export default function TutorialPage() {
   };
 
   return (
+    <>
+    <Navbar />
     <div className="min-h-screen bg-gradient-to-b from-sky-100 to-sky-200 text-gray-900">
       {/* ================= Hero Section ================= */}
       <section className="text-center py-16 px-6 bg-blue-600 text-white rounded-b-3xl shadow-lg">
@@ -241,5 +244,6 @@ export default function TutorialPage() {
         )}
       </section>
     </div>
+    </>
   );
 }

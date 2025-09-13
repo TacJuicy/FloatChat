@@ -1,5 +1,9 @@
+import Navbar from "@/components/Navbar";
+
 export default function LoginPage() {
     return (
+      <>
+      <Navbar />
       <div className="min-h-screen bg-gray-100 flex bg-gradient-to-b from-sky-200 to-white items-center justify-center">
         <div className="w-full max-w-md bg-white rounded-lg shadow p-8">
           <h1 className="text-2xl font-semibold text-center text-gray-800 mb-6">
@@ -89,6 +93,7 @@ export default function LoginPage() {
             </p>
         </div>
       </div>
+      </>
     );
   }
   
