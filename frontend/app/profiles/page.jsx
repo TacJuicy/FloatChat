@@ -41,7 +41,7 @@ export default function ProfilesPage() {
           <option>Salinity vs Depth</option>
           <option>Density vs Depth</option>
         </select>
-        <button className="bg-blue-600 text-white px-4 py-2 rounded-lg">
+        <button className="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition shadow-sm">
           Load Profile
         </button>
       </div>

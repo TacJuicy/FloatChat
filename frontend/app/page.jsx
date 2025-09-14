@@ -23,7 +23,7 @@ export default function HomePage() {
 
       {/* Navigation Bar */}
       <nav className="absolute top-0 left-0 w-full flex justify-between items-center px-8 py-6 z-20">
-        <div className="text-white font-bold text-xl">🌊 AquaBot</div>
+        <div className="text-white font-bold text-xl">🌊 FloatChat</div>
         <div className="flex space-x-8 text-white font-medium">
           <a href="/tutorial" className="hover:text-blue-300 transition">What We Do</a>
           <a href="/login" className="hover:text-blue-300 transition">Login</a>
