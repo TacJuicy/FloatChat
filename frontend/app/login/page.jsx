@@ -13,11 +13,11 @@ export default function LoginPage() {
           <form className="space-y-4">
             <div>
               <label className="block text-sm font-medium text-gray-700 mb-1">
-                Email
+                Email / Mobile no
               </label>
               <input
                 type="email"
-                placeholder="Enter your email"
+                placeholder="Enter your email / mobile no"
                 className="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring focus:ring-sky-300"
               />
             </div>
