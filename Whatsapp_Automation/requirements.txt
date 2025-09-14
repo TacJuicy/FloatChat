@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+python-dateutil
+transformers
+huggingface_hub
+torch
+markdown-pdf
+boto3
+python-dotenv
+requests
